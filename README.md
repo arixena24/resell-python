@@ -1,6 +1,6 @@
-# resell-python (Python rewrite of cuappdev/resell-react-native)
+# Stushare (Python rewrite of cuappdev/stushare-react-native)
 
-This repo is a **Python-first** rebuild of the Resell app concept:
+This repo is a **Python-first** rebuild of the Stushare app concept:
 - **Backend:** FastAPI + SQLAlchemy + Postgres (or SQLite for local dev)
 - **Frontend:** Streamlit web client (fast to iterate for hackathons)
 - **Storage:** local file storage for dev; S3-ready upload via presigned URLs

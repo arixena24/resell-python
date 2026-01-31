@@ -7,7 +7,7 @@ from .routers.listings_routes import router as listings_router
 from .routers.uploads_routes import router as uploads_router
 from .routers.chat_routes import router as chat_router
 
-app = FastAPI(title="Resell Python API")
+app = FastAPI(title="Stushare Python API")
 
 # Dev-friendly CORS (tighten for prod)
 app.add_middleware(

@@ -6,7 +6,7 @@ import streamlit as st
 
 API_BASE_URL = os.getenv("API_BASE_URL", "http://localhost:8000")
 
-st.set_page_config(page_title="Resell (Python)", layout="centered")
+st.set_page_config(page_title="Stushare (Python)", layout="centered")
 
 def api_headers():
     token = st.session_state.get("token")
@@ -96,7 +96,7 @@ def messages():
     st.info("The API endpoints exist, but the UI is intentionally minimal for hackathon speed.")
 
 def main():
-    st.title("Resell (Python)")
+    st.title("Stushare (Python)")
     st.caption(f"API: {API_BASE_URL}")
 
     if "token" not in st.session_state:
